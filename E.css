@@ -1,0 +1,323 @@
+#parent1{
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 240px;
+    margin-top: 20px;
+    background-color: black;
+    overflow: hidden;
+
+}
+
+#logo{
+   color: white;
+   margin-left: 20px;
+}
+
+#navbar{
+display: flex;
+flex-wrap: nowrap;
+gap: 95px;
+margin-top: 20px;
+    
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+#a{
+    color: white;
+    margin-top: 10px;
+}
+#acart{
+    color: white;
+    margin-top: 10px;
+    position: relative;
+    left: -20px;
+}
+
+#input1{
+    width: 250px;
+    height: 30px;
+    border: none;
+      border-radius: 25px;
+    border-color:black;
+       
+}
+
+/* ------------------------------------------------ */
+
+#parent2{
+ 
+overflow: hidden;
+background-color: yellow;
+
+
+}
+ 
+#div1{
+    color: black;
+  position: relative;
+  top: 45px;
+  left: 10px;
+  font-size: 15px;
+
+}
+
+#div2{
+ font-size: 80px;
+}
+
+#div3{
+    color:rgb(32, 56, 178);
+     font-size: 80px;
+}
+
+#div4{
+    position: relative;
+    top: -40px;
+    font-size: 20px;
+}
+
+#input2{
+    width: 380px;
+    height: 40px;
+    position: relative;
+    top: -30px;
+    left: 10px;
+    border-radius: 25px;
+    border-color:black;
+    border: none;
+}
+
+#div5{
+    position: relative;
+    top: -20px;
+    left: 20px;
+}
+
+#div6{
+     position: relative;
+    top: -85px;
+    left: 220px;
+}
+
+#div7{
+     position: relative;
+    top: -150px;
+    left: 400px;
+}
+#div1,
+#div2,
+#div3,
+#div4,
+#div5,
+#div6,
+#div7,
+#input2 {
+    transform: translateX(90px);
+    
+      
+}
+
+/* ------------------------------------------- */
+
+#parent3{
+   margin: 0;
+   padding: 0;
+   overflow: hidden;
+  
+background-color: #EAF1FA;
+}
+
+
+
+#div8{
+  color: #243B67;
+  font-size: 20px;
+  transform: translateX(90px);
+}
+
+
+#div9{
+ position: relative;
+ font-size: 30px;
+ top: -20px;
+ transform: translateX(90px);
+ color:black;
+}
+
+#div10,#div11,#div12{
+    border: 1px solid;
+    border-radius: 85px;
+    border-color: grey;
+    width: 251px;
+    background-color: #243B67;
+    height: 220px;   
+}
+
+#div10:hover{
+    border-color: lightseagreen;
+ 
+}
+
+
+#div11:hover{
+    border-color: lightseagreen;
+}
+
+
+#div12:hover{
+    border-color: lightseagreen;
+}
+
+
+img{
+    width: 150px;
+    border-radius: 50%;
+  position: relative;
+  left: 100px;
+
+
+}
+
+#parent3part1{
+ display: flex;
+ gap: 200px;
+ overflow: hidden;
+ transform: translatex(90px);
+ 
+}
+
+#copy{
+    position: relative;
+    top: -30px;
+    left: 35px;
+}
+
+/* --------------------------------------------- */
+/* PRODUCTS */
+#parent4{
+    background-color: #EAF1FA;
+    padding: 20px;
+    margin: 0px;
+    overflow: hidden;
+}
+#products{
+
+display: flex;
+flex-wrap: wrap;
+gap: 80px;
+padding: 20px;
+
+}
+
+#div13{
+   display: flex;
+   flex-wrap: wrap;
+  width: 200px;
+  border: 1px solid;
+  border-radius: 25px;
+  text-align: center;
+  background-color: #E9E1D5;
+
+}
+
+#imgp{
+width: 100px;
+position: relative;
+left: 50px;
+}
+
+#price{
+   position: relative;
+   left: 50px;
+   font-size: 15px;
+   top: -35px;
+   color:#172554;
+   
+}
+
+#pbtn{
+    width: 100px;
+    height: 30px;
+    position: relative;
+  top: 20px;
+  left: -25px;
+  background-color: #172554;
+  color: 	#FFFFFF;
+  border-color: #172554;
+}
+
+#div14{
+   display: flex;
+   flex-wrap: wrap;
+  width: 200px;
+  border: 1px solid;
+  border-radius: 25px;
+  text-align: center;
+  background-color: #E9E1D5;
+
+}
+
+#div15{
+   display: flex;
+   flex-wrap: wrap;
+  width: 200px;
+  border: 1px solid;
+  border-radius: 25px;
+  text-align: center;
+  background-color: #E9E1D5;
+
+}
+
+#div16{
+   display: flex;
+   flex-wrap: wrap;
+  width: 200px;
+  border: 1px solid;
+  border-radius: 25px;
+  text-align: center;
+  background-color: #E9E1D5;
+
+}
+
+#div17,#div18,#div19,#div20,#div21,#div22,#div23{
+   display: flex;
+   flex-wrap: wrap;
+  width: 200px;
+  border: 1px solid;
+  border-radius: 25px;
+  text-align: center;
+  background-color: #E9E1D5;
+
+}
+
+#cart {
+    background: #ffff;
+    padding: 30px;
+}
+
+#cartItems {
+    display: grid;
+    gap: 15px;
+}
+
+#total {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 2px solid black;
+    color: #172554;
+    font-size: 22px;
+}
+
+#parent5{
+ 
+    text-align: center;
+    background-color:black;
+    color: white;
+    height: 150px;
+    overflow: hidden;
+
+
+}
